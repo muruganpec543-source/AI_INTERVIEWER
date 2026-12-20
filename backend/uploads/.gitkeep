@@ -1,0 +1,1 @@
+"""Private upload directory; files are never served publicly."""
